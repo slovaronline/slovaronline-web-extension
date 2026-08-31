@@ -1,20 +1,16 @@
 {
     "name": "SLOVARonline",
     "description": "Quick search by the largest database of dictionaries online | SLOVARonline.com",
-    "version": "1.1",
-    "manifest_version": 2,
+    "version": "1.2.0",
+    "manifest_version": 3,
     "icons": {
         "16": "icon-16x16.png",
         "48": "icon-48x48.png",
         "128": "icon-128x128.png"
     },
-    "browser_action": {
+    "action": {
         "default_title": "Открыть сайт slovaronline.com в новой вкладке",
-        "default_icon" : "icon-128x128.png",
+        "default_icon": "icon-128x128.png",
         "default_popup": "public/index.html"
-    },
-    "permissions": [],
-    "background":{
-        "scripts": ["background.js"]
     }
 }
